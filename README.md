@@ -11,6 +11,7 @@
 - 🌱 正在学习 **Flutter 和 Harmony** 技术
 - 🤔 正在寻找关于 **Flutter和Harmony** 开发的帮助
 - 📫 如何联系我: [邮箱](mailto:tianchoy@live.com) [饭否](https://fanfou.com/tianchoy)
+- 🤖 CodeBuddy
 
 
 ## 🛠️ 使用的技术栈
